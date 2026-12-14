@@ -23,6 +23,7 @@ Day-wise DSA Targets | Practising Data Structures and Algorithms for at least on
 | [0383-ransom-note](https://github.com/Gurudevkini/DSA/tree/master/0383-ransom-note) |
 | [0387-first-unique-character-in-a-string](https://github.com/Gurudevkini/DSA/tree/master/0387-first-unique-character-in-a-string) |
 | [1189-maximum-number-of-balloons](https://github.com/Gurudevkini/DSA/tree/master/1189-maximum-number-of-balloons) |
+| [1796-second-largest-digit-in-a-string](https://github.com/Gurudevkini/DSA/tree/master/1796-second-largest-digit-in-a-string) |
 ## Database
 |  |
 | ------- |
@@ -57,6 +58,7 @@ Day-wise DSA Targets | Practising Data Structures and Algorithms for at least on
 | [0387-first-unique-character-in-a-string](https://github.com/Gurudevkini/DSA/tree/master/0387-first-unique-character-in-a-string) |
 | [0412-fizz-buzz](https://github.com/Gurudevkini/DSA/tree/master/0412-fizz-buzz) |
 | [1189-maximum-number-of-balloons](https://github.com/Gurudevkini/DSA/tree/master/1189-maximum-number-of-balloons) |
+| [1796-second-largest-digit-in-a-string](https://github.com/Gurudevkini/DSA/tree/master/1796-second-largest-digit-in-a-string) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/Gurudevkini/DSA/tree/master/2243-calculate-digit-sum-of-a-string) |
 ## Dynamic Programming
 |  |
