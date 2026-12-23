@@ -9,6 +9,7 @@ Day-wise DSA Targets | Practising Data Structures and Algorithms for at least on
 | [0001-two-sum](https://github.com/Gurudevkini/DSA/tree/master/0001-two-sum) |
 | [0027-remove-element](https://github.com/Gurudevkini/DSA/tree/master/0027-remove-element) |
 | [0088-merge-sorted-array](https://github.com/Gurudevkini/DSA/tree/master/0088-merge-sorted-array) |
+| [0217-contains-duplicate](https://github.com/Gurudevkini/DSA/tree/master/0217-contains-duplicate) |
 | [1254-number-of-closed-islands](https://github.com/Gurudevkini/DSA/tree/master/1254-number-of-closed-islands) |
 | [1480-running-sum-of-1d-array](https://github.com/Gurudevkini/DSA/tree/master/1480-running-sum-of-1d-array) |
 | [1672-richest-customer-wealth](https://github.com/Gurudevkini/DSA/tree/master/1672-richest-customer-wealth) |
@@ -20,6 +21,7 @@ Day-wise DSA Targets | Practising Data Structures and Algorithms for at least on
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/Gurudevkini/DSA/tree/master/0001-two-sum) |
+| [0217-contains-duplicate](https://github.com/Gurudevkini/DSA/tree/master/0217-contains-duplicate) |
 | [0383-ransom-note](https://github.com/Gurudevkini/DSA/tree/master/0383-ransom-note) |
 | [0387-first-unique-character-in-a-string](https://github.com/Gurudevkini/DSA/tree/master/0387-first-unique-character-in-a-string) |
 | [1189-maximum-number-of-balloons](https://github.com/Gurudevkini/DSA/tree/master/1189-maximum-number-of-balloons) |
@@ -79,6 +81,7 @@ Day-wise DSA Targets | Practising Data Structures and Algorithms for at least on
 |  |
 | ------- |
 | [0088-merge-sorted-array](https://github.com/Gurudevkini/DSA/tree/master/0088-merge-sorted-array) |
+| [0217-contains-duplicate](https://github.com/Gurudevkini/DSA/tree/master/0217-contains-duplicate) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/Gurudevkini/DSA/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/Gurudevkini/DSA/tree/master/2567-minimum-score-by-changing-two-elements) |
 ## Binary Search
