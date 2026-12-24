@@ -8,6 +8,7 @@ Day-wise DSA Targets | Practising Data Structures and Algorithms for at least on
 | ------- |
 | [0001-two-sum](https://github.com/Gurudevkini/DSA/tree/master/0001-two-sum) |
 | [0027-remove-element](https://github.com/Gurudevkini/DSA/tree/master/0027-remove-element) |
+| [0066-plus-one](https://github.com/Gurudevkini/DSA/tree/master/0066-plus-one) |
 | [0088-merge-sorted-array](https://github.com/Gurudevkini/DSA/tree/master/0088-merge-sorted-array) |
 | [0217-contains-duplicate](https://github.com/Gurudevkini/DSA/tree/master/0217-contains-duplicate) |
 | [1254-number-of-closed-islands](https://github.com/Gurudevkini/DSA/tree/master/1254-number-of-closed-islands) |
@@ -47,6 +48,7 @@ Day-wise DSA Targets | Practising Data Structures and Algorithms for at least on
 |  |
 | ------- |
 | [0009-palindrome-number](https://github.com/Gurudevkini/DSA/tree/master/0009-palindrome-number) |
+| [0066-plus-one](https://github.com/Gurudevkini/DSA/tree/master/0066-plus-one) |
 | [0412-fizz-buzz](https://github.com/Gurudevkini/DSA/tree/master/0412-fizz-buzz) |
 | [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/Gurudevkini/DSA/tree/master/1281-subtract-the-product-and-sum-of-digits-of-an-integer) |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/Gurudevkini/DSA/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
